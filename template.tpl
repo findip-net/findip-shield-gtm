@@ -145,7 +145,7 @@ const SDK_URL = 'https://cdn.findip.net/shield/v1.js';
 
 // The SDK (1.0.9+) hashes userId and email itself with SHA-256 in the browser
 // and attaches only user_id_hash / email_hash / email_domain / plan to events.
-const hasIdentity = Boolean(data.userId || data.userEmail || data.plan);
+const hasIdentity = !!(data.userId || data.userEmail || data.plan);
 
 const onSuccess = () => {
   const options = {
