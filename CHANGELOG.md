@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-27
+
+- Description: list the signals Shield reports today. No change to how the tag works.
+
 ## 1.0.0 - 2026-08-10
 
 - Initial FindIP Shield tag template.

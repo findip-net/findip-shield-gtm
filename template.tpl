@@ -18,7 +18,7 @@ ___INFO___
     "id": "findip",
     "displayName": "FindIP"
   },
-  "description": "Visitor risk detection for your website: VPN/proxy/Tor/hosting/malicious flags and a risk score for every session. Loads the FindIP Shield SDK from cdn.findip.net.",
+  "description": "Visitor risk detection for your website: VPN, proxy, Tor, relay and malicious-IP flags and a risk score for every session. Loads the FindIP Shield SDK from cdn.findip.net.",
   "categories": [
     "UTILITY",
     "ANALYTICS"
