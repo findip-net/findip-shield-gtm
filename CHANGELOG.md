@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 - 2026-12-27
+
+- Add the optional "Identify the visitor" settings: user ID, email, plan and hash salt.
+- Add the FindIP Shield icon.
+- Link directly to www.findip.net.
+
 ## 1.0.1 - 2026-12-27
 
 - Description: list the signals Shield reports today. No change to how the tag works.

@@ -1,6 +1,6 @@
 # FindIP Shield for Google Tag Manager
 
-The official Google Tag Manager tag template for [FindIP Shield](https://findip.net/docs/shield). It installs the Shield browser SDK and can push visitor risk results to the GTM `dataLayer`.
+The official Google Tag Manager tag template for [FindIP Shield](https://www.findip.net/docs/shield). It installs the Shield browser SDK and can push visitor risk results to the GTM `dataLayer`.
 
 Shield reports network signals such as VPN, proxy, Tor, relay, and malicious-IP activity without collecting form values.
 
@@ -41,6 +41,7 @@ https://cdn.findip.net/shield/gtm/findip-shield.tpl
 | Auto-track | Tracks page views, session activity, and supported forms automatically. |
 | Privacy mode | Selects `strict`, `balanced`, or `advanced` collection behavior. |
 | Push to dataLayer | Emits `findip_risk_result` after a risk response is received. |
+| Identify the visitor | Optional user ID, email, plan and hash salt from your own GTM variables. The SDK hashes the ID and email with SHA-256 and encrypts them in the browser; the plain values are never sent. |
 
 ## DataLayer event
 
@@ -59,7 +60,7 @@ When enabled, Shield pushes an event similar to:
 }
 ```
 
-See the [GTM integration reference](https://findip.net/docs/shield/google-tag-manager) for the full contract and consent examples.
+See the [GTM integration reference](https://www.findip.net/docs/shield/google-tag-manager) for the full contract and consent examples.
 
 ## Permissions and external services
 
@@ -69,7 +70,7 @@ The template requests permission to:
 - Call the SDK's `FindIP.init` method.
 - Log SDK loading failures in GTM debug mode.
 
-The SDK sends visitor risk events to `https://shield.findip.net/`. Review [Data Collection](https://findip.net/docs/shield/data-collection), [Privacy Modes](https://findip.net/docs/shield/privacy-modes), and the [FindIP Threat Network](https://findip.net/docs/shield/threat-network) before publishing the tag.
+The SDK sends visitor risk events to `https://shield.findip.net/`. Review [Data Collection](https://www.findip.net/docs/shield/data-collection), [Privacy Modes](https://www.findip.net/docs/shield/privacy-modes), and the [FindIP Threat Network](https://www.findip.net/docs/shield/threat-network) before publishing the tag.
 
 ## Support and security
 

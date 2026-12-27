@@ -1,5 +1,5 @@
-homepage: "https://findip.net"
-documentation: "https://findip.net/docs/shield/google-tag-manager"
+homepage: "https://www.findip.net"
+documentation: "https://www.findip.net/docs/shield/google-tag-manager"
 versions:
   - sha: ea4c37aefd722f78868968030a2d32c3391b1cc9
     changeNotes: Updated the description to list the signals Shield reports today.
