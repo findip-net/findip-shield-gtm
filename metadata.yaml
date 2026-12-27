@@ -1,7 +1,7 @@
 homepage: "https://www.findip.net"
 documentation: "https://www.findip.net/docs/shield/google-tag-manager"
 versions:
-  - sha: 4076151587b9877181f5a48ab9e375e9f2b57a13
+  - sha: b7be0063381440cd36ce6ac249e158c1ffc0bb44
     changeNotes: Added the optional visitor identification settings and the FindIP Shield icon.
   - sha: ea4c37aefd722f78868968030a2d32c3391b1cc9
     changeNotes: Updated the description to list the signals Shield reports today.
