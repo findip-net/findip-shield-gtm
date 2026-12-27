@@ -2,7 +2,7 @@
 
 The official Google Tag Manager tag template for [FindIP Shield](https://findip.net/docs/shield). It installs the Shield browser SDK and can push visitor risk results to the GTM `dataLayer`.
 
-Shield reports network signals such as VPN, proxy, Tor, relay, hosting, datacenter, and malicious-IP activity without collecting form values.
+Shield reports network signals such as VPN, proxy, Tor, relay, and malicious-IP activity without collecting form values.
 
 ## See Shield in action
 
