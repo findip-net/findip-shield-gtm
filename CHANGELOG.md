@@ -5,6 +5,7 @@
 - Add the optional "Identify the visitor" settings: user ID, email, plan and hash salt.
 - Add the FindIP Shield icon.
 - Link directly to www.findip.net.
+- Shorten the description to Tag Manager's 200-character limit and rename a test Tag Manager rejected.
 
 ## 1.0.1 - 2026-12-27
 
